@@ -4,6 +4,10 @@
 A comprehensive data analytics project focused on retail sales performance analysis, featuring executive-level KPIs, advanced visualizations, and actionable business insights. This project demonstrates professional data analysis techniques suitable for business intelligence and retail analytics applications.
 
 ---
+*Intern Name:* Pranali Ingale  
+*Intern ID:* CITS2281
+*Domain:* Data Analytics  
+*Organization:* CODTECH IT Solutions
 
 ## Business Problem
 
